@@ -21,7 +21,6 @@
             padding: 0;
             margin: 0;
         }
-         /* Gaya untuk Header Marquee */
             #header-title {
                 background: white;
                 border-bottom: 2px solid #ccc;
@@ -37,10 +36,9 @@
                 z-index: 1000;
             }
 
-            /* Kompas Arah Mata Angin */
             #compass-container {
                 position: absolute;
-                top: 590px; /* Disesuaikan karena ada header di atas */
+                top: 590px; 
                 right: 15px;
                 z-index: 1000;
                 width: 80px;
@@ -83,10 +81,10 @@
 </marquee>
         </div>
 
-        <!-- Peta -->
+        
         <div id="map"></div>
 
-        <!-- Kompas Arah Mata Angin -->
+       
         <div id="compass-container">
             <svg id="compass-svg" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
                 <circle cx="50" cy="50" r="46" fill="none" stroke="#333" stroke-width="2"/>
@@ -624,7 +622,7 @@
         });
         var overlaysTree = [
             {label: '<img src="legend/TPSEksisting_8.png" /> TPS Eksisting', layer: layer_TPSEksisting_8},
-            {label: '<img src="legend/TPS_7.png" /> TPS', layer: layer_TPS_7},
+            {label: '<img src="legend/TPS_7.png" /> TPA', layer: layer_TPS_7},
             {label: '<img src="legend/TPAMOJOKERTO_6.png" /> TPA MOJOKERTO', layer: layer_TPAMOJOKERTO_6},
             {label: '<img src="legend/AdministrasiKecamatan_5.png" /> Administrasi Kecamatan ', layer: layer_AdministrasiKecamatan_5},
             {label: '<img src="legend/KotaMojokerto_4.png" /> Kota Mojokerto', layer: layer_KotaMojokerto_4},
